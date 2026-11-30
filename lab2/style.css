@@ -1,0 +1,124 @@
+.clocks-wrapper {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.clock-block p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* 1. Реалізація за допомогою POSITION */
+.clock-pos {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background-color: #eeeeee;
+    border: 3px solid #000000;
+    border-radius: 32px;
+    box-sizing: border-box;
+}
+
+.dot-pos {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: #ff0000;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.dot-top {
+    top: 12px;
+    left: 87px;
+}
+
+.dot-bottom {
+    bottom: 12px;
+    left: 87px;
+}
+
+.dot-left {
+    top: 87px;
+    left: 12px;
+}
+
+.dot-right {
+    top: 87px;
+    right: 12px;
+}
+
+.hand-pos {
+    position: absolute;
+    background-color: #000000;
+}
+
+/* Вертикальна стрілка */
+.hand-v {
+    width: 7px;
+    height: 92px;
+    top: 22px;
+    left: 93.5px;
+}
+
+/* Горизонтальна стрілка */
+.hand-h {
+    width: 76px;
+    height: 7px;
+    top: 93.5px;
+    left: 80px;
+}
+
+/*   2. Реалізація за допомогою TRANSFORM    */
+.clock-trans {
+    width: 200px;
+    height: 200px;
+    background-color: #eeeeee;
+    border: 3px solid #000000;
+    border-radius: 32px;
+    box-sizing: border-box;
+}
+
+.dot-trans {
+    width: 20px;
+    height: 20px;
+    background-color: #ff0000;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.dot-t-top {
+    transform: translate(87px, 12px);
+}
+
+.dot-t-right {
+    transform: translate(162px, 67px);
+}
+
+.dot-t-bottom {
+    transform: translate(87px, 122px);
+}
+
+.dot-t-left {
+    transform: translate(12px, 27px);
+}
+
+.hand-trans {
+    background-color: #000000;
+}
+
+.hand-t-v {
+    width: 7px;
+    height: 92px;
+    transform: translate(93.5px, -58px);
+}
+
+.hand-t-h {
+    width: 76px;
+    height: 7px;
+    transform: translate(80px, -78.5px);
+}
