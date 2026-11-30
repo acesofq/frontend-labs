@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #7e7e7e;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.top-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px 15px 12px;
+}
+
+#download-btn {
+    padding: 10px 26px;
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #3a4045;
+    border: 1px solid #2b3035;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#download-btn:hover {
+    background-color: #2c3136;
+}
+
+#download-btn:active {
+    transform: scale(0.98);
+}
+
+.status-text {
+    margin-top: 10px;
+    font-size: 28px;
+    font-weight: 500;
+    color: #1f1f1f;
+    min-height: 36px;
+}
+
+.status-text.error {
+    color: #ffdddd;
+}
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.user-card {
+    background-color: #363c42;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.user-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.user-info {
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 15px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.user-info p strong {
+    color: #cfd8dc;
+}
