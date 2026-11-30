@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коряк Д.Р. ІС-41 ЛР-5 Варіант 7 (№127)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ЗАВДАННЯ 1 -->
+    <section class="task-section">
+        <h2>Завдання 1. Валідація форми (Варіант 7)</h2>
+        <div class="form-wrapper">
+            <form id="validation-form" novalidate>
+                <h3>Форма для заповнення</h3>
+
+                <div class="field-group">
+                    <label for="pib">ПІБ (формат: ТТТТТТ Т.Т.)</label>
+                    <input type="text" id="pib" placeholder="Наприклад: Коряк Д.Р.">
+                </div>
+
+                <div class="field-group">
+                    <label for="variant">Варіант (формат: ЧЧ)</label>
+                    <input type="text" id="variant" placeholder="Наприклад: 07">
+                </div>
+
+                <div class="field-group">
+                    <label for="phone">Телефон (формат: (ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ)</label>
+                    <input type="text" id="phone" placeholder="Наприклад: (095)-123-45-67">
+                </div>
+
+                <div class="field-group">
+                    <label for="faculty">Факультет (формат: ТТТТ)</label>
+                    <input type="text" id="faculty" placeholder="Наприклад: ФІОТ">
+                </div>
+
+                <div class="field-group">
+                    <label for="address">Адреса (Поштовий індекс) (формат: м. ЧЧЧЧЧ)</label>
+                    <input type="text" id="address" placeholder="Наприклад: м. 40000">
+                </div>
+
+                <button type="submit" id="submit-btn">Підтвердити</button>
+            </form>
+
+            <div id="output-box" class="output-box hidden">
+                <h3>Введені дані</h3>
+                <p><strong>ПІБ:</strong> <span id="out-pib"></span></p>
+                <p><strong>Варіант:</strong> <span id="out-variant"></span></p>
+                <p><strong>Телефон:</strong> <span id="out-phone"></span></p>
+                <p><strong>Факультет:</strong> <span id="out-faculty"></span></p>
+                <p><strong>Адреса (Поштовий індекс):</strong> <span id="out-address"></span></p>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- ЗАВДАННЯ 2 -->
+    <section class="task-section">
+        <h2>Завдання 2. Таблиця 6×6 (Варіант 7 — клітинка №7)</h2>
+        <div class="table-wrapper">
+            <label for="color-picker" class="palette-label">Оберіть колір із палітри:</label>
+            <input type="color" id="color-picker" value="#ff0000">
+            <table id="grid-table"></table>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
