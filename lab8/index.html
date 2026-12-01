@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edustage — Online Education Platform (Коряк Д.Р. ІС-41 ЛР-8)</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo">
+                <span class="logo-badge"></span>
+                <span class="logo-text">edustage</span>
+            </a>
+
+            <nav class="nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#features" class="nav-link">About</a></li>
+                    <li class="has-dropdown">
+                        <a href="#courses" class="nav-link dropdown-toggle">
+                            Pages <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#courses">Courses</a></li>
+                            <li><a href="#register">Course Registration</a></li>
+                            <li><a href="#trainers">Our Trainers</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="#events" class="nav-link dropdown-toggle">
+                            Blog <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#events">Upcoming Events</a></li>
+                            <li><a href="#events" id="openAllEventsBtn">Event Schedule</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#footer" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="search-btn" id="searchToggleBtn" aria-label="Search courses">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button type="button" class="burger-btn" id="burgerBtn" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="search-bar" id="searchBar">
+            <div class="container search-bar-inner">
+                <input type="text" id="courseSearchInput" placeholder="Search courses (e.g. Design, Social Media, Engineering)...">
+                <button type="button" id="searchClearBtn" aria-label="Close search">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <p class="hero-subtitle">BEST ONLINE EDUCATION SERVICE IN THE WORLD</p>
+            <h1 class="hero-title">ONE STEP AHEAD THIS SEASON</h1>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-navy">LEARN MORE</a>
+                <a href="#courses" class="btn btn-yellow">SEE COURSE</a>
+            </div>
+        </div>
+        <div class="hero-image-wrap">
+            <img
+                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80"
+                alt="Students learning together"
+                class="hero-image"
+            >
+        </div>
+    </section>
+
+    <section class="features section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Awesome Feature</h2>
+                <p class="section-subtitle">Modern tools and expert mentorship designed to accelerate your career growth</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="feature-title">Scholarship Facility</h3>
+                    <p class="feature-text">
+                        Merit-based grants and flexible tuition support for motivated students worldwide.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="feature-title">Sell Online Course</h3>
+                    <p class="feature-text">
+                        Interactive video lessons, hands-on projects, and lifetime access to learning materials.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="feature-title">Global Certification</h3>
+                    <p class="feature-text">
+                        Verified digital certificates recognized by leading technology companies and employers.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="courses section" id="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Popular Courses</h2>
+                <p class="section-subtitle">Explore practical programs created by practicing industry specialists</p>
+            </div>
+
+            <div class="courses-grid" id="coursesGrid">
+                <article class="course-card" data-title="Custom Product Design" data-category="DESIGN" data-price="$25" data-author="Cameron">
+                    <div class="course-thumb">
+                        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=80" alt="Custom Product Design">
+                        <span class="course-price">$25</span>
+                    </div>
+                    <div class="course-body">
+                        <span class="course-tag">DESIGN</span>
+                        <h3 class="course-title">
+                            <a href="#" class="open-course-modal">Custom Product Design</a>
+                        </h3>
+                        <p class="course-desc">
+                            Learn user research, wireframing, and interactive prototyping in Figma from scratch.
+                        </p>
+                        <div class="course-footer">
+                            <div class="course-author">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Cameron">
+                                <span>Cameron</span>
+                            </div>
+                            <div class="course-stats">
+                                <span><i class="fa-regular fa-user"></i> 25</span>
+                                <button type="button" class="like-btn" aria-label="Like course">
+                                    <i class="fa-regular fa-heart"></i> <span class="like-count">35</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card" data-title="Social Media Network" data-category="MARKETING" data-price="$25" data-author="Cameron">
+                    <div class="course-thumb">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Social Media Network">
+                        <span class="course-price">$25</span>
+                    </div>
+                    <div class="course-body">
+                        <span class="course-tag">MARKETING</span>
+                        <h3 class="course-title">
+                            <a href="#" class="open-course-modal">Social Media Network</a>
+                        </h3>
+                        <p class="course-desc">
+                            Build effective brand strategies, engaging content plans, and data-driven ad campaigns.
+                        </p>
+                        <div class="course-footer">
+                            <div class="course-author">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Cameron">
+                                <span>Cameron</span>
+                            </div>
+                            <div class="course-stats">
+                                <span><i class="fa-regular fa-user"></i> 25</span>
+                                <button type="button" class="like-btn" aria-label="Like course">
+                                    <i class="fa-regular fa-heart"></i> <span class="like-count">35</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="course-card" data-title="Computer Engineering" data-category="DEVELOPMENT" data-price="$25" data-author="Cameron">
+                    <div class="course-thumb">
+                        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=800&q=80" alt="Computer Engineering">
+                        <span class="course-price">$25</span>
+                    </div>
+                    <div class="course-body">
+                        <span class="course-tag">DEVELOPMENT</span>
+                        <h3 class="course-title">
+                            <a href="#" class="open-course-modal">Computer Engineering</a>
+                        </h3>
+                        <p class="course-desc">
+                            Master modern software architecture, algorithms, and full-stack web application development.
+                        </p>
+                        <div class="course-footer">
+                            <div class="course-author">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Cameron">
+                                <span>Cameron</span>
+                            </div>
+                            <div class="course-stats">
+                                <span><i class="fa-regular fa-user"></i> 25</span>
+                                <button type="button" class="like-btn" aria-label="Like course">
+                                    <i class="fa-regular fa-heart"></i> <span class="like-count">35</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p class="no-results-msg" id="noCoursesMsg" hidden>No courses match your search query.</p>
+        </div>
+    </section>
+
+    <section class="register section" id="register">
+        <div class="container register-grid">
+            <div class="register-info">
+                <h2 class="register-title">Register Now</h2>
+                <p class="register-text">
+                    Reserve your spot in our upcoming seasonal cohort and get free access to introductory workshops,
+                    career consultations, and starter learning materials.
+                </p>
+
+                <div class="countdown" id="countdownTimer">
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="timerDays">150</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="timerHours">23</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="timerMins">47</span>
+                        <span class="countdown-label">Mins</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="timerSecs">59</span>
+                        <span class="countdown-label">Secs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="register-form-card">
+                <h3 class="form-title">Courses for Free</h3>
+                <p class="form-subtitle">It is high time for learning</p>
+                <form id="registerForm" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="regName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="regPhone" placeholder="Your Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="regEmail" placeholder="Your Email Address" required>
+                    </div>
+                    <button type="submit" class="btn btn-yellow btn-full">SUBMIT</button>
+                    <p class="form-feedback" id="registerFeedback"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="trainers section" id="trainers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Expert Trainers</h2>
+                <p class="section-subtitle">Learn directly from mentors with years of real-world product experience</p>
+            </div>
+
+            <div class="trainers-grid">
+                <article class="trainer-card">
+                    <div class="trainer-photo">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Mated Nithan">
+                    </div>
+                    <div class="trainer-body">
+                        <h3 class="trainer-name">Mated Nithan</h3>
+                        <p class="trainer-role">Sr. Web Designer</p>
+                        <p class="trainer-bio">
+                            Specializes in design systems, responsive web interfaces, and user-centered product architecture.
+                        </p>
+                        <div class="trainer-socials">
+                            <a href="#trainers" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#trainers" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#trainers" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#trainers" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trainer-card">
+                    <div class="trainer-photo">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="David Cameron">
+                    </div>
+                    <div class="trainer-body">
+                        <h3 class="trainer-name">David Cameron</h3>
+                        <p class="trainer-role">Sr. UX Researcher</p>
+                        <p class="trainer-bio">
+                            Helps teams turn complex customer insights into intuitive mobile and desktop applications.
+                        </p>
+                        <div class="trainer-socials">
+                            <a href="#trainers" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#trainers" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#trainers" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#trainers" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trainer-card">
+                    <div class="trainer-photo">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" alt="Jain Redmel">
+                    </div>
+                    <div class="trainer-body">
+                        <h3 class="trainer-name">Jain Redmel</h3>
+                        <p class="trainer-role">Sr. Faculty Data Science</p>
+                        <p class="trainer-bio">
+                            Focuses on applied machine learning, data visualization, and scalable backend engineering.
+                        </p>
+                        <div class="trainer-socials">
+                            <a href="#trainers" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#trainers" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#trainers" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#trainers" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trainer-card">
+                    <div class="trainer-photo">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80" alt="Nathan Macken">
+                    </div>
+                    <div class="trainer-body">
+                        <h3 class="trainer-name">Nathan Macken</h3>
+                        <p class="trainer-role">Lead Frontend Architect</p>
+                        <p class="trainer-bio">
+                            Mentors students in modern JavaScript, component design, and high-performance web apps.
+                        </p>
+                        <div class="trainer-socials">
+                            <a href="#trainers" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#trainers" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#trainers" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#trainers" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="events section" id="events">
+        <div class="container">
+            <div class="section-header section-header-light">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Join live open workshops, portfolio reviews, and Q&amp;A sessions with our instructors</p>
+            </div>
+
+            <div class="events-grid">
+                <article class="event-card">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80" alt="UI/UX Design Workshop" class="event-bg">
+                    <div class="event-overlay">
+                        <div class="event-meta">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">Jun</span>
+                            </div>
+                            <div class="event-info">
+                                <p><i class="fa-regular fa-clock"></i> 12:00 AM - 12:30 AM</p>
+                                <p><i class="fa-solid fa-location-dot"></i> Hilton Quebec</p>
+                            </div>
+                        </div>
+                        <p class="event-desc">
+                            Hands-on UI/UX Product Design workshop: building responsive layouts and interactive prototypes from scratch.
+                        </p>
+                        <button
+                            type="button"
+                            class="btn btn-yellow btn-sm open-event-modal"
+                            data-event-title="UI/UX Product Design Workshop (15 Jun)"
+                            data-event-place="Hilton Quebec, 12:00 AM - 12:30 AM"
+                        >
+                            VIEW DETAILS
+                        </button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80" alt="Computer Engineering Seminar" class="event-bg">
+                    <div class="event-overlay">
+                        <div class="event-meta">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">Jun</span>
+                            </div>
+                            <div class="event-info">
+                                <p><i class="fa-regular fa-clock"></i> 12:00 AM - 12:30 AM</p>
+                                <p><i class="fa-solid fa-location-dot"></i> Hilton Quebec</p>
+                            </div>
+                        </div>
+                        <p class="event-desc">
+                            Open Computer Engineering seminar covering modern web development, Git workflows, and portfolio building.
+                        </p>
+                        <button
+                            type="button"
+                            class="btn btn-yellow btn-sm open-event-modal"
+                            data-event-title="Computer Engineering Open Seminar (15 Jun)"
+                            data-event-place="Hilton Quebec, 12:00 AM - 12:30 AM"
+                        >
+                            VIEW DETAILS
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="events-more">
+                <a href="#events" class="view-all-link" id="viewAllEventsLink">
+                    VIEW ALL EVENT <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-badge"></span>
+                    <span class="footer-logo-text">edustage</span>
+                </a>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="#features">About</a>
+                    <a href="#courses">Courses</a>
+                    <a href="#trainers">Trainers</a>
+                    <a href="#events">Events</a>
+                </nav>
+
+                <div class="footer-socials">
+                    <a href="#footer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#footer" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#footer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#footer" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Edustage. All rights reserved. &middot; <a href="mailto:info@edustage.com">info@edustage.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop" id="infoModal" hidden>
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="modal-badge" id="modalBadge">COURSE DETAILS</span>
+            <h3 class="modal-title" id="modalTitle">Course Title</h3>
+            <p class="modal-meta" id="modalMeta"></p>
+            <p class="modal-text" id="modalText">
+                The curriculum includes practical assignments, mentor code reviews, and an official Edustage certificate upon completion.
+            </p>
+            <div class="modal-actions">
+                <a href="#register" class="btn btn-yellow" id="modalActionBtn">REGISTER NOW</a>
+                <button type="button" class="btn btn-navy" id="modalCancelBtn">CLOSE</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
